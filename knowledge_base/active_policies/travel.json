@@ -1,0 +1,14 @@
+{
+  "id": "NB-TRAVEL",
+  "title": "Travel reimbursement",
+  "department": "Finance",
+  "access": "employee",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["travel", "reimbursement", "airfare"],
+  "paragraphs": [
+    "Submit business travel claims within 30 calendar days of return.",
+    "Economy airfare and standard lodging qualify with itemized receipts and prior approval."
+  ]
+}

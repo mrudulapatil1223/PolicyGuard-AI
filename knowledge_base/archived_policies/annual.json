@@ -1,0 +1,11 @@
+{
+  "id": "NB-ANNUAL",
+  "title": "Annual leave",
+  "department": "People",
+  "access": "employee",
+  "version": "1.0",
+  "effective": "2025-01-01",
+  "status": "superseded",
+  "terms": ["annual leave", "vacation", "holiday allowance", "leave days"],
+  "paragraphs": ["Full-time employees received 18 annual leave days."]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "NB-ACCESS",
+  "title": "Password and access management",
+  "department": "IT",
+  "access": "employee",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["password", "access management", "mfa"],
+  "paragraphs": [
+    "Use a passphrase of at least 14 characters and enable MFA for company accounts.",
+    "Access requests require approval from the resource owner."
+  ]
+}

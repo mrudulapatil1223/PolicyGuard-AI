@@ -1,0 +1,11 @@
+{
+  "id": "NB-REMOTE",
+  "title": "Work from home",
+  "department": "People",
+  "access": "employee",
+  "version": "1.0",
+  "effective": "2025-01-01",
+  "status": "superseded",
+  "terms": ["work from home", "remote work", "wfh", "hybrid"],
+  "paragraphs": ["Eligible employees could work remotely one day per week."]
+}

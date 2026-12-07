@@ -1,0 +1,14 @@
+{
+  "id": "NB-SECURITY",
+  "title": "Information security",
+  "department": "IT",
+  "access": "employee",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["information security", "incident", "security policy"],
+  "paragraphs": [
+    "Report suspected information security incidents to the IT service desk within one hour.",
+    "Use company-managed devices and approved storage for internal data."
+  ]
+}

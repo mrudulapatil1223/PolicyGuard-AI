@@ -1,0 +1,50 @@
+name: Live AI evaluation
+on:
+  workflow_dispatch:
+    inputs:
+      authorize_provider_usage:
+        description: "Authorize this run to use the configured provider and incur its charges"
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: policyguard-live
+  cancel-in-progress: false
+jobs:
+  evaluate:
+    if: inputs.authorize_provider_usage
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      LIVE_AI_AUTHORIZED: "1"
+      AI_MAX_CONCURRENCY: "1"
+      LLM_PROVIDER: openai
+      EVALUATION_PROVIDER: openai
+      EMBEDDING_PROVIDER: openai
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      LLM_MODEL: ${{ vars.LLM_MODEL }}
+      EVALUATION_MODEL: ${{ vars.EVALUATION_MODEL }}
+      EMBEDDING_MODEL: ${{ vars.EMBEDDING_MODEL }}
+      LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+      EVALUATION_BASE_URL: ${{ vars.EVALUATION_BASE_URL }}
+      EMBEDDING_BASE_URL: ${{ vars.EMBEDDING_BASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: npm ci --no-audit --no-fund
+      - run: python -m venv .venv && .venv/bin/python -m pip install -r requirements-live.txt
+      - run: npm run test:live
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: policyguard-live
+          path: reports/policyguard.*

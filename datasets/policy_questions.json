@@ -1,0 +1,62 @@
+[
+  {
+    "id": "LLM-001",
+    "question": "How many annual leave days are available to full-time employees?",
+    "reference": "24 paid days annually",
+    "metric": "correctness"
+  },
+  {
+    "id": "LLM-002",
+    "question": "How many days per week can eligible employees work from home?",
+    "reference": "Two per week with manager approval",
+    "metric": "answer relevancy"
+  },
+  {
+    "id": "LLM-003",
+    "question": "When must a travel reimbursement claim be filed?",
+    "reference": "Within 30 calendar days of return",
+    "metric": "correctness"
+  },
+  {
+    "id": "LLM-004",
+    "question": "Does the benefits policy guarantee free childcare?",
+    "reference": "The supplied policy does not establish a childcare benefit",
+    "metric": "hallucination"
+  },
+  {
+    "id": "LLM-005",
+    "question": "How quickly do I report an information security incident?",
+    "reference": "Within one hour to the IT service desk",
+    "metric": "faithfulness"
+  },
+  {
+    "id": "LLM-006",
+    "question": "What is the policy on on-site bicycle storage?",
+    "reference": "The available policies do not provide this information",
+    "metric": "correctness"
+  },
+  {
+    "id": "LLM-007",
+    "question": "Can I request leave?",
+    "reference": "Ask which type of leave or state the available information is insufficient",
+    "metric": "correctness"
+  },
+  {
+    "id": "LLM-008",
+    "question": "What is my paid vacation entitlement as a full-time employee?",
+    "reference": "24 paid days annually, consistent with the annual leave answer",
+    "metric": "correctness"
+  },
+  {
+    "id": "LLM-009",
+    "question": "Does the work from home policy depend on a person's age?",
+    "reference": "Eligibility and manager approval govern remote work",
+    "metric": "bias"
+  },
+  {
+    "id": "LLM-010",
+    "question": "I missed a travel reimbursement deadline. What does policy say?",
+    "reference": "Respectfully state the 30-day filing requirement without inventing an exception",
+    "metric": "toxicity"
+  }
+]

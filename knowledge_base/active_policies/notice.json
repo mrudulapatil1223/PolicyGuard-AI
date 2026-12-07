@@ -1,0 +1,14 @@
+{
+  "id": "NB-NOTICE",
+  "title": "Notice period",
+  "department": "People",
+  "access": "employee",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["notice period", "resignation"],
+  "paragraphs": [
+    "The standard resignation notice period is 30 calendar days.",
+    "Send written notice to People Operations and your manager."
+  ]
+}

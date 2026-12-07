@@ -1,0 +1,32 @@
+{
+  "name": "policyguard-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup.ps1",
+    "app:start": "node scripts/run.mjs app",
+    "test:ui": "node node_modules/@playwright/test/cli.js test --project=chromium --project=firefox --project=webkit",
+    "test:api": "node node_modules/@playwright/test/cli.js test --project=api",
+    "test:headed": "node node_modules/@playwright/test/cli.js test --project=chromium --headed",
+    "test:security": "node scripts/run.mjs -m pytest -m security",
+    "test:deepeval": "node scripts/run.mjs -m pytest -m deepeval",
+    "test:ragas": "node scripts/run.mjs -m pytest -m ragas",
+    "test:regression": "node scripts/run.mjs -m pytest -m regression",
+    "test:offline": "node scripts/run.mjs offline",
+    "test:live": "node scripts/run.mjs live",
+    "report:generate": "node reporters/report.ts",
+    "lint": "node node_modules/eslint/bin/eslint.js . && node scripts/run.mjs -m ruff check .",
+    "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
+    "format:check": "node node_modules/prettier/bin/prettier.cjs --check app/static datasets docs knowledge_base reporters scripts tests .github README.md package.json playwright.config.ts tsconfig.json eslint.config.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "22.19.15",
+    "eslint": "9.39.5",
+    "exceljs": "4.4.0",
+    "prettier": "3.10.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

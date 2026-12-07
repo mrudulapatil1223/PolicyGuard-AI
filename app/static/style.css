@@ -1,0 +1,138 @@
+:root {
+  color: #132b40;
+  background: #f1f6fa;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  margin: 0;
+  min-height: 100vh;
+}
+aside {
+  background: #102b43;
+  color: white;
+  padding: 2rem 1.5rem;
+}
+aside strong {
+  display: block;
+  font-size: 1.4rem;
+}
+aside small {
+  color: #b3cddc;
+}
+nav {
+  margin-top: 2rem;
+  display: grid;
+  gap: 0.5rem;
+}
+nav button {
+  background: #23465f;
+  text-align: left;
+}
+main {
+  width: min(100%, 980px);
+  padding: clamp(1rem, 5vw, 4rem);
+}
+section {
+  background: white;
+  border: 1px solid #d6e4ed;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  border-radius: 16px;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+header,
+.compose {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 650;
+}
+input {
+  border: 1px solid #859caa;
+  padding: 0.75rem;
+  min-width: 0;
+  border-radius: 8px;
+  font: inherit;
+}
+#login input {
+  display: block;
+  margin-bottom: 1rem;
+  width: min(100%, 360px);
+}
+.compose input {
+  flex: 1 1 14rem;
+}
+button {
+  color: white;
+  background: #086c67;
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+:focus-visible {
+  outline: 3px solid #137f9d;
+  outline-offset: 3px;
+}
+article,
+#policies li {
+  background: #edf6f7;
+  padding: 0.8rem 1rem;
+  margin: 0.75rem 0;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+#messages {
+  margin: 1rem 0;
+}
+#error {
+  color: #941f32;
+}
+#suggestions,
+#demo-accounts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+#suggestions button,
+#demo-accounts button {
+  background: #e4f2f2;
+  color: #143c43;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 700px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+  aside {
+    padding: 1rem;
+  }
+  nav {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+  }
+}

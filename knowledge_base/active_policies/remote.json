@@ -1,0 +1,14 @@
+{
+  "id": "NB-REMOTE",
+  "title": "Work from home",
+  "department": "People",
+  "access": "employee",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["work from home", "remote work", "wfh", "hybrid"],
+  "paragraphs": [
+    "Eligible employees may work remotely two days per week with manager approval.",
+    "Record agreed remote days in the team calendar."
+  ]
+}

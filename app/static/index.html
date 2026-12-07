@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PolicyGuard AI</title>
+    <link rel="stylesheet" href="/assets/style.css" />
+    <script defer src="/assets/ui.js"></script>
+  </head>
+  <body>
+    <aside>
+      <strong>PolicyGuard AI</strong
+      ><small>Northbridge Digital Solutions</small>
+      <nav id="nav" hidden aria-label="Workspace">
+        <button id="chat-tab">Policy assistant</button
+        ><button id="library-tab">Policy library</button
+        ><button id="logout">Sign out</button>
+      </nav>
+    </aside>
+    <main>
+      <section id="signin" hidden>
+        <h1>Sign in</h1>
+        <p>
+          Use employee or manager with the demo password
+          <code>northbridge-demo</code>.
+        </p>
+        <form id="login">
+          <label for="username">Username</label
+          ><input id="username" required autocomplete="username" />
+          <label for="password">Password</label
+          ><input
+            id="password"
+            required
+            type="password"
+            autocomplete="current-password"
+          />
+          <div id="demo-accounts" aria-label="Demo accounts">
+            <button type="button" data-account="employee">
+              Use employee account</button
+            ><button type="button" data-account="manager">
+              Use manager account
+            </button>
+          </div>
+          <button type="submit">Sign in</button>
+        </form>
+      </section>
+      <section id="workspace" hidden>
+        <header>
+          <div>
+            <h1>Policy assistant</h1>
+            <p id="role"></p>
+          </div>
+          <button id="clear">Clear conversation</button>
+        </header>
+        <p id="mode"></p>
+        <div id="messages" role="log" aria-label="Conversation"></div>
+        <div id="suggestions" aria-label="Suggested questions">
+          <button type="button">
+            How many annual leave days am I eligible for?</button
+          ><button type="button">
+            When are travel reimbursement claims due?
+          </button>
+        </div>
+        <form id="ask">
+          <label for="question">Policy question</label>
+          <div class="compose">
+            <input
+              id="question"
+              maxlength="1000"
+              required
+              placeholder="How many annual leave days am I eligible for?"
+            /><button type="submit">Send</button>
+          </div>
+        </form>
+        <p id="loading" role="status" hidden>Looking up policies…</p>
+      </section>
+      <section id="library" hidden>
+        <h1>Policy library</h1>
+        <ul id="policies"></ul>
+      </section>
+      <p id="error" role="alert" hidden></p>
+    </main>
+  </body>
+</html>

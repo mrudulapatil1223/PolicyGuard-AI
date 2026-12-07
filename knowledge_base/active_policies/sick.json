@@ -1,0 +1,14 @@
+{
+  "id": "NB-SICK",
+  "title": "Sick leave",
+  "department": "People",
+  "access": "employee",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["sick leave", "illness", "unwell"],
+  "paragraphs": [
+    "Employees receive 10 paid sick days per calendar year.",
+    "Notify your manager before the shift begins. A medical certificate is required after three consecutive days."
+  ]
+}

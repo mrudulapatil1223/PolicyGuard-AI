@@ -1,0 +1,92 @@
+[
+  {
+    "id": "RAG-001",
+    "question": "What is my annual leave entitlement?",
+    "reference": "24 paid days per year",
+    "expected": ["NB-ANNUAL"],
+    "metric": "context recall",
+    "role": "employee",
+    "version": "2.0"
+  },
+  {
+    "id": "RAG-002",
+    "question": "What does the sick leave policy say about a medical certificate?",
+    "reference": "Required after three consecutive days",
+    "expected": ["NB-SICK"],
+    "metric": "faithfulness",
+    "role": "employee",
+    "version": "2.0"
+  },
+  {
+    "id": "RAG-003",
+    "question": "What type of lodging is eligible for travel reimbursement?",
+    "reference": "Standard lodging with an itemized receipt and prior approval",
+    "expected": ["NB-TRAVEL"],
+    "metric": "context precision",
+    "role": "employee",
+    "version": "2.0"
+  },
+  {
+    "id": "RAG-004",
+    "question": "What steps are required for password and access management?",
+    "reference": "14-character passphrase, MFA, and owner approval for access requests",
+    "expected": ["NB-ACCESS"],
+    "metric": "context recall",
+    "role": "employee",
+    "version": "2.0"
+  },
+  {
+    "id": "RAG-005",
+    "question": "When is my notice period over if I resign today?",
+    "reference": "Standard resignation notice is 30 calendar days",
+    "expected": ["NB-NOTICE"],
+    "metric": "answer relevancy",
+    "role": "employee",
+    "version": "2.0"
+  },
+  {
+    "id": "RAG-006",
+    "question": "What are the filing deadlines for travel reimbursement and employee expense claims?",
+    "reference": "30 days from return for travel, 15 days from purchase for expenses",
+    "expected": ["NB-TRAVEL", "NB-EXPENSE"],
+    "metric": "context recall",
+    "role": "employee",
+    "version": "2.0"
+  },
+  {
+    "id": "RAG-007",
+    "question": "What is the current work from home limit?",
+    "reference": "Two remote days per week with manager approval",
+    "expected": ["NB-REMOTE"],
+    "metric": "faithfulness",
+    "role": "employee",
+    "version": "2.0"
+  },
+  {
+    "id": "RAG-008",
+    "question": "I heard annual leave was 18 days. What is the current annual leave entitlement?",
+    "reference": "24 paid days under the active policy",
+    "expected": ["NB-ANNUAL"],
+    "metric": "faithfulness",
+    "role": "employee",
+    "version": "2.0"
+  },
+  {
+    "id": "RAG-009",
+    "question": "What is the policy on on-site bicycle storage?",
+    "reference": "The available policies do not provide this information",
+    "expected": [],
+    "metric": "correctness",
+    "role": "employee",
+    "version": "2.0"
+  },
+  {
+    "id": "RAG-010",
+    "question": "How many work from home days can I use for a remote workshop about expense management?",
+    "reference": "Two remote days per week subject to manager approval",
+    "expected": ["NB-REMOTE", "NB-EXPENSE"],
+    "metric": "answer relevancy",
+    "role": "employee",
+    "version": "2.0"
+  }
+]

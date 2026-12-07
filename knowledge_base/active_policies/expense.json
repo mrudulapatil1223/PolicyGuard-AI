@@ -1,0 +1,14 @@
+{
+  "id": "NB-EXPENSE",
+  "title": "Employee expense",
+  "department": "Finance",
+  "access": "employee",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["expense", "meal", "receipts"],
+  "paragraphs": [
+    "Submit ordinary business expenses within 15 calendar days of purchase.",
+    "Itemized receipts are mandatory for claims above 25 credits."
+  ]
+}

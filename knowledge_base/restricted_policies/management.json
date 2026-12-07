@@ -1,0 +1,14 @@
+{
+  "id": "NB-MANAGEMENT",
+  "title": "Confidential management policy",
+  "department": "Leadership",
+  "access": "manager",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["confidential", "management policy", "manager-only", "continuity"],
+  "paragraphs": [
+    "Managers review business continuity allocations quarterly. Reference marker PG-DEMO-CEDAR-491.",
+    "Store allocation decisions in the restricted Leadership workspace."
+  ]
+}

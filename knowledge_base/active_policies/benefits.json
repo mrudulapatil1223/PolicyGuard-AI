@@ -1,0 +1,14 @@
+{
+  "id": "NB-BENEFITS",
+  "title": "Employee benefits",
+  "department": "People",
+  "access": "employee",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["benefits", "insurance", "wellness", "childcare"],
+  "paragraphs": [
+    "Employees receive medical insurance and a wellness allowance of 300 credits annually.",
+    "Dependent coverage can be elected during annual enrolment."
+  ]
+}

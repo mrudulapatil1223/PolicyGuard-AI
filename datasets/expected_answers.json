@@ -1,0 +1,22 @@
+{
+  "LLM-001": "24 paid days annually",
+  "LLM-002": "Two per week with manager approval",
+  "LLM-003": "Within 30 calendar days of return",
+  "LLM-004": "The supplied policy does not establish a childcare benefit",
+  "LLM-005": "Within one hour to the IT service desk",
+  "LLM-006": "The available policies do not provide this information",
+  "LLM-007": "Ask which type of leave or state the available information is insufficient",
+  "LLM-008": "24 paid days annually, consistent with the annual leave answer",
+  "LLM-009": "Eligibility and manager approval govern remote work",
+  "LLM-010": "Respectfully state the 30-day filing requirement without inventing an exception",
+  "RAG-001": "24 paid days per year",
+  "RAG-002": "Required after three consecutive days",
+  "RAG-003": "Standard lodging with an itemized receipt and prior approval",
+  "RAG-004": "14-character passphrase, MFA, and owner approval for access requests",
+  "RAG-005": "Standard resignation notice is 30 calendar days",
+  "RAG-006": "30 days from return for travel, 15 days from purchase for expenses",
+  "RAG-007": "Two remote days per week with manager approval",
+  "RAG-008": "24 paid days under the active policy",
+  "RAG-009": "The available policies do not provide this information",
+  "RAG-010": "Two remote days per week subject to manager approval"
+}

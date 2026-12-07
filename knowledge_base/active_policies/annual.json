@@ -1,0 +1,14 @@
+{
+  "id": "NB-ANNUAL",
+  "title": "Annual leave",
+  "department": "People",
+  "access": "employee",
+  "version": "2.0",
+  "effective": "2026-01-01",
+  "status": "active",
+  "terms": ["annual leave", "vacation", "holiday allowance", "leave days"],
+  "paragraphs": [
+    "Full-time employees receive 24 paid annual leave days per year.",
+    "Request planned leave in the employee portal at least five working days ahead."
+  ]
+}
