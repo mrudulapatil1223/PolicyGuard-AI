@@ -34,7 +34,7 @@ npm.cmd run setup
 npm.cmd run app:start
 ```
 
-Use `powershell -ExecutionPolicy Bypass -File scripts/setup.ps1 -OfflineOnly` for the smaller offline environment. Setup creates `.venv`, installs project packages and checks Playwright's browser cache. Open [the local application](http://127.0.0.1:8000). Sign in as `employee` or `manager` with the public synthetic password `northbridge-demo`. This demo uses one-hour, in-memory sessions and local HTTP. Production authentication, TLS and persistent chat storage are outside its scope.
+The default setup creates an offline `.venv` and checks Playwright's browser cache. Open [the local application](http://127.0.0.1:8000). Sign in as `employee` or `manager` with the public synthetic password `northbridge-demo`. This demo uses one-hour, in-memory sessions and local HTTP. Production authentication, TLS and persistent chat storage are outside its scope.
 
 ## Linux setup
 
@@ -74,7 +74,7 @@ Playwright manages a separate deterministic server on port 8765. Use `PW_TIMEOUT
 
 ## Live configuration
 
-Copy `.env.example` to `.env`. Set `LLM_MODEL`, `EVALUATION_MODEL` and `EMBEDDING_MODEL`. For Ollama use the local `ollama` provider and an OpenAI-compatible `/v1` endpoint. For an OpenAI-compatible hosted provider use `openai`, set the corresponding base URLs and supply an authorized key via `OPENAI_API_KEY`. Choose a chat judge that can reliably produce structured JSON, and an embedding model that supports the embeddings endpoint.
+Run `npm.cmd run setup:live` on Windows or install `requirements-live.txt` on Linux to add the optional provider and evaluation libraries. Copy `.env.example` to `.env`. Set `LLM_MODEL`, `EVALUATION_MODEL` and `EMBEDDING_MODEL`. For Ollama use the local `ollama` provider and an OpenAI-compatible `/v1` endpoint. For an OpenAI-compatible hosted provider use `openai`, set the corresponding base URLs and supply an authorized key via `OPENAI_API_KEY`. Choose a chat judge that can reliably produce structured JSON, and an embedding model that supports the embeddings endpoint.
 
 Only after approving the chosen provider, set `LIVE_AI_AUTHORIZED=1` and run `npm.cmd run test:live`. For an individual live suite or the app, also set `APP_MODE=live`. Keep the local key in the ignored `.env` or the process environment. The offline runner forces deterministic demo mode and needs no paid API credentials. It records live cases as skipped. A required live run containing skips fails its quality gate. Variable overrides and metric directions are documented in [AI evaluation metrics](docs/AI_EVALUATION_METRICS.md).
 

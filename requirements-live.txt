@@ -3,7 +3,7 @@ openai==1.109.1
 chromadb==1.0.21
 deepeval==3.7.9
 ragas==0.3.7
-langchain==0.3.27
+langchain==0.3.30
 langchain-community==0.3.31
-langchain-core==0.3.79
+langchain-core==0.3.85
 langchain-openai==0.3.35
