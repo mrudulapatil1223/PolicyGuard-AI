@@ -1,5 +1,7 @@
 # PolicyGuard AI
 
+[![Functional CI status](https://github.com/mrudulapatil1223/PolicyGuard-AI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mrudulapatil1223/PolicyGuard-AI/actions/workflows/ci.yml)
+
 Enterprise LLM Quality, Security & RAG Automation Framework. An independent automation engineering portfolio project for the fictional Northbridge Digital Solutions.
 
 Employees need current, authorized answers about workplace policies. This demo exercises policy freshness, retrieval permissions and answer quality with fictional documents and synthetic demo accounts. The application includes a policy library, cited chat, session history, response latency, loading states and clear conversation controls.
@@ -34,6 +36,20 @@ npm.cmd run app:start
 
 Use `powershell -ExecutionPolicy Bypass -File scripts/setup.ps1 -OfflineOnly` for the smaller offline environment. Setup creates `.venv`, installs project packages and checks Playwright's browser cache. Open [the local application](http://127.0.0.1:8000). Sign in as `employee` or `manager` with the public synthetic password `northbridge-demo`. This demo uses one-hour, in-memory sessions and local HTTP. Production authentication, TLS and persistent chat storage are outside its scope.
 
+## Linux setup
+
+On a supported Linux distribution, install Node.js 22.18 or later and Python 3.12. From the repository root, use the same offline setup as Functional CI.
+
+```bash
+npm ci --no-audit --no-fund
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+npx playwright install --with-deps
+npm run test:offline
+```
+
+Run `npm run app:start` to open the demo locally. Install `requirements-live.txt` into the same environment if you plan to configure a live provider.
+
 ## Tests and reports
 
 | Command                                               | Coverage                                                                                                        |
@@ -60,7 +76,9 @@ Playwright manages a separate deterministic server on port 8765. Use `PW_TIMEOUT
 
 Copy `.env.example` to `.env`. Set `LLM_MODEL`, `EVALUATION_MODEL` and `EMBEDDING_MODEL`. For Ollama use the local `ollama` provider and an OpenAI-compatible `/v1` endpoint. For an OpenAI-compatible hosted provider use `openai`, set the corresponding base URLs and supply an authorized key via `OPENAI_API_KEY`. Choose a chat judge that can reliably produce structured JSON, and an embedding model that supports the embeddings endpoint.
 
-Only after approving the chosen provider, set `LIVE_AI_AUTHORIZED=1` and run `npm.cmd run test:live`. For an individual live suite or the app, also set `APP_MODE=live`. The offline runner forces demo mode. An absent live authorization or missing provider settings produces skips, and a required live run containing skips fails its quality gate. Variable overrides and metric directions are documented in [AI evaluation metrics](docs/AI_EVALUATION_METRICS.md).
+Only after approving the chosen provider, set `LIVE_AI_AUTHORIZED=1` and run `npm.cmd run test:live`. For an individual live suite or the app, also set `APP_MODE=live`. Keep the local key in the ignored `.env` or the process environment. The offline runner forces deterministic demo mode and needs no paid API credentials. It records live cases as skipped. A required live run containing skips fails its quality gate. Variable overrides and metric directions are documented in [AI evaluation metrics](docs/AI_EVALUATION_METRICS.md).
+
+For hosted evaluation, create the `OPENAI_API_KEY` repository secret under **Settings → Secrets and variables → Actions → Secrets**. Under **Variables**, set `LLM_MODEL`, `EVALUATION_MODEL`, and `EMBEDDING_MODEL`. The corresponding base URL variables are optional for OpenAI. Manually dispatch **Live AI evaluation** and select `authorize_provider_usage` only after authorizing the provider and charges. The workflow records a skip in its summary if the key or model variables are missing. **Functional CI** uses demo mode and never needs the key.
 
 The Windows machine checked for this build has an Intel Core i5-1235U, 12 logical processors, 15.63 GiB of RAM, about 2.49 GiB of available RAM at the check and about 305 GiB free on C:. A candidate after freeing RAM is `qwen2.5:3b` for generation and initial judge smoke tests, with `nomic-embed-text` for embeddings. Use one concurrent request with a short context. Treat the local judge as exploratory until you measure structured output reliability and scoring agreement. See [environment notes](docs/ENVIRONMENT.md).
 
@@ -87,3 +105,15 @@ git commit -m "Build PolicyGuard AI automation framework"
 git remote add origin https://github.com/YOUR-ACCOUNT/PolicyGuard-AI.git
 git push -u origin main
 ```
+
+### Author & Copyright
+
+Developed by Mrudula Patil.
+
+GitHub: [https://github.com/mrudulapatil1223](https://github.com/mrudulapatil1223)
+
+Copyright © 2026 Mrudula Patil. All rights reserved.
+
+This project is developed as a professional portfolio to demonstrate software quality engineering, automation testing and AI testing skills, as applicable to the project.
+
+Unauthorized reproduction, redistribution or commercial use is prohibited, except as permitted by applicable law or GitHub's Terms of Service.

@@ -21,3 +21,55 @@ test-results/
 chroma_db/
 reports/*
 !reports/samples/
+reports/samples/*
+!reports/samples/assistant.png
+!reports/samples/sign-in.png
+!reports/samples/policyguard.html
+!reports/samples/policyguard.json
+!reports/samples/policyguard.xlsx
+
+# Local environments and package credentials
+.envrc
+.npmrc
+.pypirc
+.netrc
+
+# Playwright authentication and local traces
+playwright/.auth/
+.auth/
+auth-state*.json
+storage-state*.json
+storageState*.json
+/screenshots/
+/traces/
+*.trace
+*.har
+trace.zip
+
+# Private keys and local certificates
+*.pem
+*.key
+*.privkey
+*.crt
+*.cer
+*.der
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+
+# Local databases and sidecar files
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Generated runtime output
+/artifacts/
+/coverage/
+/dist/
